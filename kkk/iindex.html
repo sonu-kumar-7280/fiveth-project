@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raksha Bandhan Celebration</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #e4d3d8;
+      color: #ca1c1c;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.8em;
+      margin: 20px 0 10px;
+      color: #e0085e;
+    }
+
+    #celebrateBtn, #historyBtn {
+      padding: 14px 28px;
+      font-size: 17px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      margin: 15px 10px;
+      transition: 0.3s ease;
+    }
+
+    #celebrateBtn {
+      background-color: #0d1bdd;
+      color: white;
+    }
+
+    #celebrateBtn:hover {
+      background-color: #e91e63;
+    }
+
+    #historyBtn {
+      background-color: #0cabc0;
+      color: #4e342e;
+    }
+
+    #historyBtn:hover {
+      background-color: #ffb74d;
+    }
+
+    #celebrationSection {
+      display: none;
+      margin-top: 40px;
+    }
+
+    marquee {
+      font-size: 22px;
+      font-weight: bold;
+      color: #880e4f;
+      margin: 20px 0;
+    }
+
+    .confetti {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 100vw;
+      background-image: url('https://i.imgur.com/5Qf6LBu.gif');
+      background-size: cover;
+      z-index: -1;
+      display: none;
+      opacity: 0.3;
+    }
+
+    .video-container {
+      max-width: 700px;
+      margin: 20px auto;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .video-container video {
+      width: 100%;
+      height: auto;
+      border: none;
+    }
+
+    #historySection {
+      display: none;
+      max-width: 800px;
+      margin: 30px auto;
+      background-color: #fff8e1;
+      border-left: 6px solid #f57c00;
+      padding: 20px;
+      border-radius: 10px;
+      font-size: 17px;
+      color: #5d4037;
+      line-height: 1.7;
+      text-align: left;
+    }
+
+    p {
+      margin-bottom: 15px;
+    }
+
+    /* Header Marquee Style */
+    .header-marquee {
+      background: #fff8e1;
+      padding: 10px;
+      border: 2px solid #fbc02d;
+      border-radius: 8px;
+      color: #c2185b;
+      font-weight: 600;
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2em;
+      }
+
+      #celebrateBtn, #historyBtn {
+        font-size: 15px;
+        padding: 12px 20px;
+      }
+
+      marquee {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1><i class="fa-solid fa-handshake-simple"></i> Happy Raksha Bandhan! 🪔</h1>
+
+  <!-- Header Marquee -->
+  <marquee class="header-marquee" behavior="scroll" direction="left" scrollamount="6">
+    🌸 Celebrate the eternal bond of love between brothers and sisters! Wishing you a joyful and blessed Raksha Bandhan! 🌸
+  </marquee>
+
+  <!-- Buttons -->
+  <button id="celebrateBtn">
+    <i class="fa-solid fa-fireworks"></i> Celebrate Raksha Bandhan
+  </button>
+
+  <button id="historyBtn">
+    <i class="fa-solid fa-book-open"></i> View Raksha Bandhan History
+  </button>
+
+  <!-- Confetti Background -->
+  <div class="confetti" id="confettiBg"></div>
+
+  <!-- Celebration Section -->
+  <div id="celebrationSection">
+    <marquee behavior="scroll" direction="left">
+      💖 May the love between brothers and sisters remain eternal! Happy Raksha Bandhan! 💖
+    </marquee>
+
+    <!-- Paragraph about Raksha Bandhan -->
+    <p style="max-width: 700px; margin: 30px auto; font-size: 18px; line-height: 1.6; color: #5d4037;">
+      Raksha Bandhan is a beautiful celebration of the eternal bond between brothers and sisters. On this special day, a sister ties a sacred thread called <strong>Rakhi</strong> around her brother’s wrist, symbolizing her love and prayers for his well-being. In return, the brother promises to protect her for life. It's a festival of joy, care, laughter, and cherished memories that strengthen the bond of family. No matter where we are, Raksha Bandhan brings us closer — reminding us that love and protection know no distance. 💖
+    </p>
+
+    <!-- Video -->
+    <div class="video-container">
+      <video controls autoplay muted loop>
+        <source src="rakhi-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+
+  <!-- History Section -->
+  <div id="historySection">
+    <h2 style="color:#e65100;"><i class="fa-solid fa-scroll"></i> The History of Raksha Bandhan</h2>
+    <p>
+      Raksha Bandhan, meaning "the bond of protection," is an ancient Indian festival that celebrates the special bond between brothers and sisters. The tradition dates back thousands of years. According to legends, Draupadi tied a piece of cloth to Lord Krishna’s wrist when he was wounded, and in return, he vowed to protect her — a story often cited as the origin of Raksha Bandhan.
+    </p>
+    <p>
+      Historical records also mention Rani Karnavati of Mewar sending a Rakhi to Emperor Humayun, seeking protection against invaders. Touched by the gesture, he immediately set out with his army to help her. Over time, this simple thread has come to symbolize deep love, trust, and the promise of protection.
+    </p>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    const celebrateBtn = document.getElementById('celebrateBtn');
+    const celebrationSection = document.getElementById('celebrationSection');
+    const confetti = document.getElementById('confettiBg');
+    const historyBtn = document.getElementById('historyBtn');
+    const historySection = document.getElementById('historySection');
+
+    celebrateBtn.addEventListener('click', () => {
+      celebrationSection.style.display = 'block';
+      confetti.style.display = 'block';
+      celebrateBtn.style.display = 'none';
+    });
+
+    historyBtn.addEventListener('click', () => {
+      historySection.style.display = historySection.style.display === 'block' ? 'none' : 'block';
+    });
+  </script>
+
+</body>
+</html>
